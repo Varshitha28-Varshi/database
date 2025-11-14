@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodHub - Login</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="login-page">
+    <div class="container-fluid h-100">
+        <div class="row h-100 align-items-center justify-content-center">
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="login-card">
+                    <div class="text-center mb-4">
+                        <div class="logo-container">
+                            <svg width="80" height="80" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="50" cy="50" r="45" fill="#FF6B6B"/>
+                                <path d="M30 45 Q50 25 70 45" stroke="white" stroke-width="4" fill="none"/>
+                                <circle cx="40" cy="45" r="3" fill="white"/>
+                                <circle cx="60" cy="45" r="3" fill="white"/>
+                                <path d="M35 60 Q50 70 65 60" stroke="white" stroke-width="4" fill="none" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <h1 class="brand-name mt-3">FoodHub</h1>
+                        <p class="brand-tagline">Delicious food at your doorstep</p>
+                    </div>
+                    
+                    <div class="login-form">
+                        <h3 class="text-center mb-4">Welcome Back!</h3>
+                        <form id="loginForm">
+                            <div class="mb-3">
+                                <label for="phoneNumber" class="form-label">Phone Number</label>
+                                <div class="input-group">
+                                    <span class="input-group-text">+1</span>
+                                    <input type="tel" class="form-control" id="phoneNumber" 
+                                           placeholder="Enter your phone number" 
+                                           pattern="[0-9]{10}" 
+                                           maxlength="10"
+                                           required>
+                                </div>
+                                <div class="form-text">Enter 10-digit phone number</div>
+                            </div>
+                            
+                            <div class="d-grid">
+                                <button type="submit" class="btn btn-primary btn-lg">
+                                    Login
+                                </button>
+                            </div>
+                        </form>
+                        
+                        <div class="text-center mt-3">
+                            <small class="text-muted">New user? You'll be registered automatically</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/login.js"></script>
+</body>
+</html>
